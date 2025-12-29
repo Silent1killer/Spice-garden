@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Spice Garden Restaurant</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #f8f8f8;
+      color: #333;
+    }
+
+    header {
+      background: url('https://images.unsplash.com/photo-1555992336-03a23c7b20b3') center/cover no-repeat;
+      height: 90vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      text-align: center;
+      padding: 20px;
+    }
+
+    header h1 {
+      font-size: 48px;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      font-size: 20px;
+      margin-bottom: 20px;
+    }
+
+    .btn {
+      background: #25D366;
+      color: #fff;
+      padding: 12px 25px;
+      text-decoration: none;
+      border-radius: 5px;
+      font-weight: bold;
+    }
+
+    section {
+      padding: 60px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    .section-title {
+      text-align: center;
+      font-size: 32px;
+      margin-bottom: 40px;
+    }
+
+    .menu {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .menu-item {
+      background: #fff;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 5px 10px rgba(0,0,0,0.05);
+    }
+
+    .menu-item h3 {
+      margin-bottom: 10px;
+    }
+
+    .menu-item span {
+      color: #e67e22;
+      font-weight: bold;
+    }
+
+    .about {
+      background: #fff;
+      border-radius: 8px;
+      padding: 30px;
+      line-height: 1.6;
+    }
+
+    .contact {
+      text-align: center;
+    }
+
+    footer {
+      background: #222;
+      color: #fff;
+      text-align: center;
+      padding: 15px;
+      font-size: 14px;
+    }
+
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 34px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div>
+    <h1>Spice Garden</h1>
+    <p>Delicious Food • Fresh Ingredients • Great Taste</p>
+    <a class="btn" href="https://wa.me/919999999999">Order on WhatsApp</a>
+  </div>
+</header>
+
+<section>
+  <h2 class="section-title">Our Popular Dishes</h2>
+
+  <div class="menu">
+    <div class="menu-item">
+      <h3>Chicken Biryani</h3>
+      <p>Traditional dum biryani with rich spices</p>
+      <span>₹220</span>
+    </div>
+
+    <div class="menu-item">
+      <h3>Butter Chicken</h3>
+      <p>Creamy tomato-based gravy with tender chicken</p>
+      <span>₹260</span>
+    </div>
+
+    <div class="menu-item">
+      <h3>Paneer Butter Masala</h3>
+      <p>Soft paneer cooked in buttery gravy</p>
+      <span>₹210</span>
+    </div>
+
+    <div class="menu-item">
+      <h3>Veg Fried Rice</h3>
+      <p>Classic fried rice with fresh vegetables</p>
+      <span>₹160</span>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2 class="section-title">About Us</h2>
+  <div class="about">
+    <p>
+      Spice Garden is a family-friendly restaurant serving authentic Indian cuisine.
+      We focus on quality ingredients, hygienic preparation, and unforgettable taste.
+      Dine in or order online — we are here to serve you fresh and hot meals every day.
+    </p>
+  </div>
+</section>
+
+<section class="contact">
+  <h2 class="section-title">Contact Us</h2>
+  <p>📍 Main Road, City Center</p>
+  <p>📞 +91 99999 99999</p>
+  <br>
+  <a class="btn" href="https://wa.me/919999999999">Order Now</a>
+</section>
+
+<footer>
+  © 2025 Spice Garden Restaurant. All Rights Reserved.
+</footer>
+
+</body>
+</html>
